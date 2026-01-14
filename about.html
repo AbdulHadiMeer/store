@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="./about.css">
+</head>
+
+<body>
+    <h1 class="h-1">Our Commitment to Time<br>Elegance</h1>
+    <div class="container">
+        <p>
+            We believe true style is a blend of timeless accessories and captivating fragrance. From<br> the very beginning,
+            our mission has been to curate a collection of premium watches and <br>superior perfumes that embody
+            **sophistication** and **quality**. Every product is<br> carefully selected to perfectly complement your
+            personal elegance and style.
+        </p>
+
+    </div>
+    <script>
+const box = document.querySelector(".container");
+
+window.addEventListener("scroll", () => {
+    const trigger = window.innerHeight * 0.85;
+    const boxTop = box.getBoundingClientRect().top;
+
+    if (boxTop < trigger) {
+        box.style.opacity = "1";
+        box.style.transform = "translateY(0)";
+    }
+});
+</script>
+</body>
+
+</html>

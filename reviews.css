@@ -1,0 +1,119 @@
+body{
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: white;
+    transition: background-color 0.5s ease;
+    scroll-behavior: smooth;
+    animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    color: rgb(199, 44, 65);
+    font-size: 80px;
+    font-weight: bolder;
+}
+.container-2{
+ display: flex;
+ justify-content: center;
+ border: 2px solid #555;
+ background-color: #555;
+ width: 700px;
+ margin-left: 325px;
+ padding: 10px;
+ border-radius: 16px;
+ box-shadow:4px 4px 4px #666;
+ transition: transform 1s ease;
+}
+.container-2:hover{
+    transform: scale(1.02);
+}
+.p-2{
+    font-size: 30px;
+    font-style: italic;
+}
+.lower-h{
+    font-size: 30px;
+    font-style: normal;
+    color: rgb(252, 229, 29);
+}
+.container-3{
+ display: flex;
+ justify-content: center;
+ border: 2px solid #555;
+ background-color: #555;
+ width: 700px;
+ margin-left: 325px;
+ margin-top: 50px;
+ padding: 10px;
+ border-radius: 16px;
+ box-shadow:4px 4px 4px #666;
+ transition: transform 1s ease;
+}
+.p-3{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-size: 25px;
+}
+.p-4{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 768px) {
+    /* Main heading ko chhota karo */
+    .heading {
+        font-size: 40px;
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    /* Review containers ko puri screen width do aur margins theek karo */
+    .container-2, .container-3 {
+        width: 90%; /* Screen width ka 90% */
+        margin-left: 5%; /* Center karne ke liye */
+        margin-right: 5%;
+        margin-top: 25px; /* Margin kam karo */
+        padding: 15px; /* Padding badhao */
+        box-shadow: 2px 2px 2px #666; /* Shadow kam karo */
+    }
+
+    /* Card hover effect ko mobile par hata do */
+    .container-2:hover, .container-3:hover {
+        transform: scale(1.0); /* Hover effect disable */
+    }
+
+    /* Review text (p-2) aur signature (lower-h) ka size chhota karo */
+    .p-2, .lower-h {
+        font-size: 20px; /* Text size kam karo */
+        text-align: center;
+    }
+
+    /* Line breaks (<br>) ko mobile par hatana zaroori hai taki text theek se wrap ho sake */
+    .p-2 br {
+        display: none;
+    }
+
+    /* Footer text ka size chhota karo */
+    .p-3, .p-4 {
+        font-size: 16px;
+        text-align: center;
+        margin-top: 20px;
+    }
+}
+
+

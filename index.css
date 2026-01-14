@@ -1,0 +1,220 @@
+body{
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #111;
+    color: white;
+    transition: background-color 0.5s ease;
+    scroll-behavior: smooth;
+}
+.header{
+    width: 100%;
+    height: 80px;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+     animation: slideDownFade 1s ease-out forwards; /
+}
+@keyframes slideDownFade {
+    0% {
+        top: -100px;
+        opacity: 0;
+    }
+    100% {
+        top: 0;
+        opacity: 1;
+    }
+}
+.header__logo{
+    display: flex;
+    align-items: center;
+    margin-left: 80px;
+}
+.Logo{
+    width: 100px;
+    height: 100px;
+    margin-left: -280px;
+}
+.MS{
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: -180px;
+}
+.nav__list{
+    list-style: none;
+    margin-left: 150px;
+    display: flex;
+    gap: 40px;
+    font-size: 30px;
+}
+.nav__link1{
+    text-decoration: none;
+    border: 2px solid rgb(230, 184, 0);
+    background-color: rgb(230, 184, 0);
+    border-radius: 10px;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+.nav__link1:hover{
+    box-shadow:4px 4px 4px yellow;
+}
+
+.nav__link{
+    text-decoration: none;
+    color: white;
+    transition: all 0.2s ease;
+}
+.nav__link:hover{
+   border: 2px solid  #555;
+   background-color: #555;
+   padding: 10px;
+   border-radius: 10px;
+}
+.heading{
+    display: inline;
+}
+.back-h{
+    display: flex;
+    justify-content: center;
+    font-size: 180px;
+    font-weight: 100;
+    margin-top:-220px;
+    opacity: 0.3;
+    overflow-inline: auto;
+    margin-right: -30px;
+ animation: fadeinup 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+@keyframes fadeinup {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 0.5;
+        transform: translateY(0);
+    }
+}
+.h-1{
+    display: flex;
+    justify-content: center;
+    margin-top: 180px;
+    font-size: 100px;
+    font-weight: bolder;
+      animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+      
+}
+.p-1{
+    
+    font-size:35px;
+    margin-top: -90px;
+      animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+.start{
+    display: flex;
+    justify-content: center;
+}
+.child{
+display: flex;
+justify-content: center;
+}
+.child-1 {
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 9999px;
+    font-weight: 600;
+    padding: 0.75rem 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05e;
+    text-decoration: none;
+    width: 230px;   
+    font-size: 25px;
+      animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.child-1:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgb(230, 184, 0) ;
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* 600px aur usse chote screens ke liye classical responsive design */
+@media (max-width: 600px) {
+    /* Header layout ko vertical column mein change kiya */
+    .header {
+        height: auto;
+        padding: 15px 0;
+        flex-direction: column;
+    }
+
+    .header__logo {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .Logo {
+        width: 60px;
+        height: 60px;
+        margin-left: 0; /* Negative margin hataya */
+    }
+
+    .MS {
+        font-size: 24px;
+        margin-left: 10px; /* Logo ke saath space */
+    }
+
+    .nav__list {
+        margin-left: 0;
+        gap: 15px;
+        font-size: 16px;
+        justify-content: center;
+        padding: 0;
+    }
+
+    /* Badi headings ko mobile ke hisaab se chota kiya */
+    .h-1 {
+        font-size: 40px; /* 100px se kam karke 40px */
+        margin-top: 150px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .back-h {
+        font-size: 80px; /* Background text ko chota kiya taaki screen se bahar na jaye */
+        margin-top: -120px;
+    }
+
+    .p-1 {
+        font-size: 18px;
+        text-align: center;
+        margin-top: -40px;
+        padding: 0 20px;
+    }
+
+    /* Button ki width aur padding adjust ki */
+    .child-1 {
+        width: auto;
+        font-size: 18px;
+        padding: 12px 30px;
+        text-align: center;
+    }
+}
+
+
+

@@ -1,0 +1,156 @@
+.body{
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:whitesmoke;
+    transition: background-color 0.5s ease;
+    scroll-behavior: smooth;
+    animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+.h-1{
+    display: flex;
+    justify-content: center;
+    font-size: 80px;
+    color:#444 ;
+    font-weight: bolder;
+}
+.hero{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+.title{
+   color:rgb(199, 44, 65);
+   font-weight: bolder;
+}
+.card-img-1{
+    height: 280px;
+}
+.card{
+    box-shadow: 2px 2px 2px white;
+     box-shadow: 4px 4px 4px gray;
+    transition: all 0s ease;
+}
+.card:hover{
+    box-shadow: 6px 6px 6px gray;
+    transform: scale(1.05);
+}
+.card:hover {
+    background: rgba(0, 0, 0, 0.7); 
+}
+.card-body {
+    color: #000;
+    transition: 0.4s;
+}
+.card:hover .card-body {
+    color: #fff;
+}
+.add-butn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    color: rgb(25, 25, 23);
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    opacity: 0;
+    transition: 0.4s;
+    cursor: pointer;
+}
+.card:hover .add-butn {
+    opacity: 1;
+}
+.card-text {
+    opacity: 0.6;
+}
+.price{
+    opacity: 0.7;
+    font-size: 20px;
+}
+.view-R{
+    display: flex;
+    justify-content: center;
+    color: #222;
+    font-size: 25px;
+    font-weight: bold;
+    width: 300px;
+    height: 50px;
+    padding: 5px;
+    margin-top: 100px;
+    margin-bottom: 60px;
+    margin-left: 530px;
+    border: 2px solid rgb(253, 197, 12);
+    border-radius: 5px;
+    background-color: rgb(253, 197, 12);
+    text-decoration: none;
+}
+.view-R:hover{
+    transform: scale(1.05);
+    box-shadow: 4px 4px 4px rgb(253, 202, 34);
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px) {
+
+    .h-1 {
+        font-size: 40px;
+        padding-top: 20px;
+        text-align: center; /* Centering heading on mobile */
+    }
+    
+    .hero {
+        flex-wrap: wrap; 
+        justify-content: space-evenly; /* Adjusted to space-evenly for consistent gap (or use space-around) */
+        padding: 10px 5px; /* Reduced padding */
+    }
+
+    .card {
+        /* Set width to fit 2 cards per row with gap. 47% allows for gap */
+        width: 47% !important; 
+        margin: 10px 0; /* Add top/bottom margin for row gap */
+        box-shadow: 2px 2px 2px gray;
+    }
+    
+    .card-img-top, .card-img-1 {
+        height: 150px; /* Reduced height for better fit on mobile */
+        object-fit: cover; /* Ensures images look good */
+    }
+
+    .card-body {
+        padding: 10px; 
+    }
+
+    .title {
+        font-size: 1rem;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+    
+    .card-text, .price {
+        font-size: 0.8rem; /* Slightly reduced font size */
+        margin-bottom: 5px;
+    }
+    
+    /* Centering the "Read Custom Reviews" Button (.view-R) */
+    .view-R {
+        width: 200px; /* Smaller width for mobile */
+        font-size: 18px; /* Smaller font size */
+        height: 40px;
+        line-height: 40px; /* Centering text vertically */
+        padding: 0;
+        margin: 50px auto 30px auto; /* Centered horizontally on mobile */
+        display: block; /* Ensures margin: auto works for centering */
+    }
+}
